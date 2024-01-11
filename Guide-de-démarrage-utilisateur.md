@@ -16,9 +16,22 @@ Entrez le nom de la salle dont vous voulez connaître les disponibilités. La co
 
 4. Consulter les informations d'une salle
 
+Statut élève ou professeur : Entrez le nom de la salle dont vous voulez connaître les informations. La console affiche ensuite ses informations (Nombre de place, disponibilités, groupe de cours associé).
 
+Statut administrateur : En choisissant cette fonctionnalité, la console affiche la liste de toutes les salles ainsi que leur taux d'occupation associé.
 
 5. Gérer les réservations
+
+Statut élève et administrateur : 
+5.1) Réserver une salle : Entrez le jour, l'horaire et la salle que vous souhaitez réserver. La console renvoie ensuite un message de validation de la réservation, ou indique que la salle n'est pas disponible le cas échéant.  
+5.2) Voir vos réservations : Cette fonctionnalité permet d'afficher toutes vos réservations.
+5.3) Annuler une réservation : Entrez les caractéristiques de votre réservation. Si celles-ci sont correctes, votre réservation sera bien annulée. 
+
+Statut professeur : 
+5.1) Réserver une salle : Fonctionne de la même manière que pour un élève ou un administrateur, mais en tant que professeur, vous pouvez choisir de réserver une salle sur un créneau pour tout un semestre. Il vous faudra en plus pour cela préciser le nom de l'UE pour laquelle vous réservez la salle. 
+5.2) Voir vos réservations : Fonctionne de la même manière que pour un élève ou un administrateur.
+5.3) Annuler une réservation : Fonctionne de la même manière que pour un élève ou un administrateur.
+
 6. Annuler une réservation
 7. Visualiser l’occupation des salles
 8. Créer une salle
