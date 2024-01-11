@@ -33,9 +33,27 @@ Statut professeur :
 5.3) Annuler une réservation : Fonctionne de la même manière que pour un élève ou un administrateur.
 
 6. Annuler une réservation
+
+Cette fonctionnalité ne fonctionne pas. Pour annuler une réservation, voir 5.3
+
 7. Visualiser l’occupation des salles
+
+Statut administrateur : Entrez la salle dont vous souhaitez connaître l'occupation. La console affiche entre le taux d'occupation (en pourcentage) de la salle en question.
+
+Cette fonctionnalité n'est pas disponible pour les élèves et les administrateurs.
+
 8. Créer une salle
+
+Statut administrateur : Pour créer une salle, il vous suffit de rentrer le nom de la salle que vous souhaitez créer. Un message vous est ensuite affiché pour confirmer la création de la salle. 
+
+Cette fonctionnalité n'est pas disponible pour les élèves et les administrateurs.
+
 9. Exporter un emploi du temps
+
+Statut administrateur : Entrez le chemin souhaité pour enregistrer votre emploi du temps (ex: SujetA_data\edt1.cru). Entrez ensuite le chemin du fichier dans lequel vous voulez exporter (ex: Export). Votre emploi du temps est ensuite exporté. 
+
+Cette fonctionnalité n'est pas disponible pour les élèves et les administrateurs.
+
 10. Importer un emploi du temps
 11. Exporter au format Cru
 12. Exit
