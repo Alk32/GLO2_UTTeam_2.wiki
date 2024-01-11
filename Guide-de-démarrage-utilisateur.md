@@ -55,6 +55,17 @@ Statut administrateur : Entrez le chemin souhaité pour enregistrer votre emploi
 Cette fonctionnalité n'est pas disponible pour les élèves et les administrateurs.
 
 10. Importer un emploi du temps
-11. Exporter au format Cru
+
+Statut administrateur : Entrez le nom du fichier a importer. Celui-ci est ensuite importé dans l'application. 
+
+Cette fonctionnalité n'est pas disponible pour les élèves et les administrateurs.
+
+11. Exporter au format CRU
+
+Statut administrateur : Permet d'exporter les informations au format CRU.  
+
+Cette fonctionnalité n'est pas disponible pour les élèves et les administrateurs.
+
 12. Exit
 
+Cette fonctionnalité permet d'arrêter l'exécution de l'application une fois terminé. 
